@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use, build, or reference this software, please cite it as below."
+title: "rattle-elf2exe: ELF64 x86-64 to self-contained Win64 PE32+ packager with the Aggregat 4 Linux-to-Win32 Syscall Bridge"
+version: 2.0.0
+date-released: 2026-12-24
+authors:
+  - name: "Aggregat 4"
+    affiliation: "Independent Multidisciplinary Research and Development Centre, Chile"
+repository-code: "https://github.com/aggregat-4-cl/rattle-elf2exe"
+license: Apache-2.0
+keywords:
+  - "Rattle"
+  - "Aggregat 4"
+  - "Linux-to-Win32 Syscall Bridge"
+  - "ELF64"
+  - "PE32+"
+  - "Win64"
+  - "Rust"

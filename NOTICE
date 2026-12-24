@@ -1,0 +1,12 @@
+rattle-elf2exe
+Copyright 2026 Aggregat 4 (Chile)
+
+Este producto es 100 % propiedad de Aggregat 4 (Chile): el empaquetador
+Rust, el Aggregat 4 Linux-to-Win32 Syscall Bridge (runtime/a4_linux_bridge.c),
+las pruebas y la documentación son código original propio, distribuido bajo
+Apache License 2.0.
+
+No incluye ni depende de componentes de terceros (blink, Cosmopolitan,
+vendor/, toolchain/ ni msvcrt.dll). Las únicas bibliotecas enlazadas en
+tiempo de ejecución son las API del sistema operativo Windows (KERNEL32.dll
+y, de forma dinámica y opcional, advapi32.dll para RtlGenRandom).
